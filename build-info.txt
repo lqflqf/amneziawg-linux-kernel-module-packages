@@ -1,0 +1,7 @@
+release_inputs_hash=ea2d2d66b7296546a5e936be3d0cf6ad3b36189fe2d8807b628ff6f61fcacf2d
+awg_version=3.1.20261113.02
+awg_tag=v3.1.20261113-02
+awg_commit=63ed35de3d3f135b17e8eae0b84949e7700303be
+deb_version=3.1.20261113.02-1
+keys_version=2
+source_commit=01480095852d77312629768d974678e83ecd1cba
