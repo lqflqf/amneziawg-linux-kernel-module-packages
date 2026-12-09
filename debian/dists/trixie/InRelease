@@ -1,0 +1,48 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: trixie
+Components: main
+Date: Wed, 09 Dec 2026 05:18:29 +0000
+Description: AmneziaWG kernel module for Debian trixie
+Label: AmneziaWG kernel module
+Origin: AmneziaWG
+Suite: trixie
+Valid-Until: Fri, 08 Jan 2027 05:18:29 +0000
+MD5Sum:
+ 4dac965b9beb2d1aacf61d853b5ef379             4885 main/binary-amd64/Packages
+ f660744feb73a9c48a9e30cc4249dbe6             1565 main/binary-amd64/Packages.gz
+ 4dac965b9beb2d1aacf61d853b5ef379             4885 main/binary-arm64/Packages
+ f660744feb73a9c48a9e30cc4249dbe6             1565 main/binary-arm64/Packages.gz
+SHA1:
+ 4cee1948a8eb2670bf24cbfec6f6171372daa316             4885 main/binary-amd64/Packages
+ 830cb9f4ae93a652c65812a46cb27e05ce6f3083             1565 main/binary-amd64/Packages.gz
+ 4cee1948a8eb2670bf24cbfec6f6171372daa316             4885 main/binary-arm64/Packages
+ 830cb9f4ae93a652c65812a46cb27e05ce6f3083             1565 main/binary-arm64/Packages.gz
+SHA256:
+ e5aa73c81d3523559dc86f0585d1b2d2136bc5c7d76522ff5b6a5d8c0a5d9bdf             4885 main/binary-amd64/Packages
+ 6441ed7f6965c355c4d301d664b98d4e5832bb6137601eb22b3240395005a359             1565 main/binary-amd64/Packages.gz
+ e5aa73c81d3523559dc86f0585d1b2d2136bc5c7d76522ff5b6a5d8c0a5d9bdf             4885 main/binary-arm64/Packages
+ 6441ed7f6965c355c4d301d664b98d4e5832bb6137601eb22b3240395005a359             1565 main/binary-arm64/Packages.gz
+SHA512:
+ 011edacb91824b35d2b7a49d62016c3bfcebcdecc996dcd669f783540779d26b6b463863bc06aed7394b52148546f8203ec4c2c33a2f809b37dd8188fe9cb41e             4885 main/binary-amd64/Packages
+ c5fa62f7dc229c999fe6fba1582bc1faa59c3ebe3f4b2eb04c8d2d30b793cf4a9e04708c2b69d3fb5b25e4987cdc9d431f83109b12fa9955ead4e6ac7984f128             1565 main/binary-amd64/Packages.gz
+ 011edacb91824b35d2b7a49d62016c3bfcebcdecc996dcd669f783540779d26b6b463863bc06aed7394b52148546f8203ec4c2c33a2f809b37dd8188fe9cb41e             4885 main/binary-arm64/Packages
+ c5fa62f7dc229c999fe6fba1582bc1faa59c3ebe3f4b2eb04c8d2d30b793cf4a9e04708c2b69d3fb5b25e4987cdc9d431f83109b12fa9955ead4e6ac7984f128             1565 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEAhiD0zMiBXJVkc7j71pt8AdumSwFAmsY5KUACgkQ71pt8Adu
+mSy98g//cbQUKW5p3Boqoo6LVeTKmuQzVomHkZZYaSuqiKFhR1G/l1dTNTpSCOQn
+TLqeSkPD+HZsKMIP//8TTNu6VR2RgoE3xknBJ7hwQHRrO8qek1n+Uqs/Y8YIm5+0
+bI4u7Nn0hNgOkrJwEh95AmFj4+CNgxhg4b0q6p86GBVy0rZkR4HMcnB3AsdSxR/D
+7LUu5kDpKNCye862syrd4nJQMuH+zvyxU3h3KyiSdGLNof1sykhY4VEupp8ON+fx
+wGR8q4+GUWNSO7P+gE2I6jO5OT2z+Fe9YTPSRrKmRwuefHCaE9YhaDlAWeiGMVxO
+YZuGqOcT5BChpA0ABd3wbpdQPRyZHM4NaTICPWcBuZGX7H02wyAAHqMuiYfJtCGK
+gXkzk25V0BC54FW3+PV2tgCuIKYfQ5LHJapCvbTFR8PhJO6yrRartvMNtLYbKgAr
+N3wtQbUMsLssax/k864w69ykvFzSpfGCxCKj42DrM6QZ6d7zQ+4FCwJ7d18PH5em
+NKMM5EzunubkPfh2QRC4TTFst4zbPBoMVeLQTAnTmnwjPbkrVOun0oY6UYWrbrbt
+xnFVZY7TbvG0MU86p3NSh6pSCmTkCNrtbczvsSNEVCPBsDoAVUhUkzYJWyqHh7US
+iqjGcE6IqnE4XFVAYpSSIYx1vZJJnHaeSV8/H41rZVLoFBYYfj4=
+=kufW
+-----END PGP SIGNATURE-----
